@@ -1,0 +1,6 @@
+comparison,test,p_value,significant_at_05
+"Residence (all respondents, total direct spending)",Mann-Whitney,0.0001,True
+"Gender (Bexar residents, food + shopping)",Mann-Whitney,0.2768,False
+"Age (Bexar residents, food + shopping)",Kruskal-Wallis,0.0626,False
+"Party size (Bexar residents, food + shopping)",Kruskal-Wallis,0.0148,True
+"Prior visits (Bexar residents, food + shopping)",Kruskal-Wallis,0.3061,False

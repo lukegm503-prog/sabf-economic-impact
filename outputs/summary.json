@@ -1,0 +1,28 @@
+{
+  "data": "real",
+  "respondents": 314,
+  "profile": {
+    "bexar_county_share": 0.8758,
+    "first_time_share": 0.5541,
+    "female_share": 0.7962,
+    "festival_influenced_downtown_visit_share": 0.8885,
+    "stayed_overnight_share": 0.051,
+    "fully_direct_share": 0.707
+  },
+  "spending": {
+    "respondents_with_spending": 313,
+    "mean": 70.17,
+    "mean_95ci": [
+      57.27,
+      83.07
+    ],
+    "median": 44.62,
+    "trimmed_mean_5pct": 56.88,
+    "largest_single_value": 1687.5,
+    "share_spending_nothing_direct": 0.0958
+  },
+  "party_size_rank_correlation": {
+    "rho": -0.201,
+    "p_value": 0.0008
+  }
+}

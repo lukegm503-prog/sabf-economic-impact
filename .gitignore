@@ -1,0 +1,15 @@
+# Respondent-level survey data (zip codes, free-text answers): never commit
+data/raw/
+*.sav
+
+# Results from the synthetic stand-in data (regenerate with src/analyze.py)
+outputs/synthetic_run/
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
